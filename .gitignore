@@ -1,0 +1,9 @@
+node_modules/
+bun.lockb
+data/
+docs/HANDOVER.local.md
+magpie-fingerprint-*.tgz
+*.log
+*.tmp
+.DS_Store
+Thumbs.db
